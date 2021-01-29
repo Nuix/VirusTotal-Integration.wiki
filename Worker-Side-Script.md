@@ -4,6 +4,7 @@
 #### Required change
 Before running the script, a valid API key must be added to the currently empty APIKEY property.
 For example, if your key was 123456789abcdef, your file would look like;
+
 ![API Key added](https://user-images.githubusercontent.com/3867456/106308409-8f8da180-6258-11eb-9446-b5b18219231e.png)
 
 #### Optional changes
