@@ -8,7 +8,7 @@
 ```
 
 
-2. Get an API key from VirusTotal (See [Requesting a new API key](https://github.com/Nuix/VirusTotal-Integration/wiki/VirusTotal-API-Key#requesting-a-new-api-key)
+2. Get an API key from VirusTotal (See [Requesting a new API key](https://github.com/Nuix/VirusTotal-Integration/wiki/VirusTotal-API-Key#requesting-a-new-api-key))
 3. Open [VirusTotalIntegration.py](https://github.com/Nuix/VirusTotal-Integration/blob/master/Python/VirusTotalIntegration.nuixscript/VirusTotalIntegration.py) in a text editor, scroll down to the apikey row, and insert your API key between the double quotes.
 
 ![image](https://user-images.githubusercontent.com/11775738/53526965-7d1df280-3a9a-11e9-8dac-6d294278afdf.png)
