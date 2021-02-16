@@ -1,7 +1,7 @@
 ## Worker Side Script
 The worker side script version of the integration has been created to allow users to run at processing time. Because of the nature of the script ie an API call is made out to a third party for every item it matches, it is not advisable to run as is against all the data in your case. Suggested worfklow may be to filter by mime-type in the script and be selective about the data being processed with the script enabled OR to process your data as normal, and then reprocess select items in your case that you wish to check against VirusTotal. Ideally this would be done as stage in an automated workflow.
 
-Currently, the worker side script provides the results information as the standard script does, but also extracts the vHash, Autentichash and ImpHash and adds them to the item as a property. Each property is explained below;
+Currently, the worker side script provides the results information as the standard script does, but adds the vHash, Autentichash and ImpHash to the item as a properties and not custom-metadata. This is because when running a standard script it is not possible to add / modify properties as we can from a WSS. Each property is explained below;
 
 **authentihash** is a sha256 hash used by Microsoft to verify that the relevant sections of a PE image file have not been altered. Further details can be found [here.](https://docs.microsoft.com/en-us/windows-hardware/drivers/install/authenticode)
 
